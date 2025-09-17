@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Privacy Policy — My Game</title>
+  <style>
+    :root{--bg:#f7fafc;--card:#ffffff;--accent:#2563eb;--muted:#6b7280}
+    html,body{height:100%;margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial}
+    .container{max-width:900px;margin:48px auto;padding:24px}
+    header{display:flex;align-items:center;justify-content:space-between;margin-bottom:20px}
+    h1{font-size:1.6rem;margin:0}
+    p.lead{color:var(--muted);margin:6px 0 0}
+    .card{background:var(--card);border-radius:12px;padding:22px;box-shadow:0 6px 18px rgba(16,24,40,0.06)}
+    .btn{display:inline-block;padding:10px 14px;border-radius:8px;border:0;background:var(--accent);color:white;font-weight:600;cursor:pointer;text-decoration:none}
+    .btn-ghost{background:transparent;color:var(--accent);border:1px solid rgba(37,99,235,0.12)}
+    nav{margin-top:16px}
+    section{margin-top:18px;line-height:1.6}
+    h2{font-size:1.1rem;margin-top:20px}
+    footer{margin-top:28px;color:var(--muted);font-size:0.9rem}
+    .small{font-size:0.9rem;color:var(--muted)}
+    @media (max-width:520px){.container{margin:18px;padding:16px}}
+  </style>
+</head>
+<body style="background:var(--bg)">
+  <div class="container">
+    <header>
+      <div>
+        <h1 id="page-title">Privacy Policy</h1>
+        <p class="lead">We protect your information while you use our app.</p>
+      </div>
+      <div>
+        <a id="terms-btn" class="btn" href="#terms" role="button">Terms of Service</a>
+      </div>
+    </header>
+
+    <main id="privacy-view" class="card" aria-labelledby="page-title">
+      <section>
+        <p class="small">Effective date: <strong>September 17, 2025</strong></p>
+        <p>This Privacy Policy explains what data we collect, how we use it, and the rights you have regarding your information. By using our app, you agree to the practices described in this policy.</p>
+      </section>
+
+      <section>
+        <h2>1. Data We Collect</h2>
+        <ul>
+          <li>Information you provide: username, email (if provided).</li>
+          <li>Technical data: device identifiers, system information, and logs.</li>
+          <li>Usage data: session metrics, in-app interactions.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>2. How We Use Data</h2>
+        <ul>
+          <li>Provide and improve the service.</li>
+          <li>Troubleshoot issues and prevent fraud.</li>
+          <li>Analyze usage to improve user experience.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>3. Sharing with Third Parties</h2>
+        <p>We do not sell your information. We may share data with providers that help us operate (e.g., hosting, analytics), and when required by law.</p>
+      </section>
+
+      <section>
+        <h2>4. Cookies and Similar Technologies</h2>
+        <p>We use cookies and local storage for basic functions and analytics. You can block cookies in your browser, but this may affect functionality.</p>
+      </section>
+
+      <section>
+        <h2>5. Your Rights</h2>
+        <p>You may request access, correction, or deletion of your data, and object to its processing where applicable. To exercise these rights, contact us at: <a href="mailto:callmesamuxd12@gmail.com">callmesamuxd12@gmail.com</a>.</p>
+      </section>
+
+      <section>
+        <h2>6. Security</h2>
+        <p>We implement reasonable measures to protect information; however, no method is 100% secure. If a breach occurs, we will notify you as required by law.</p>
+      </section>
+
+      <footer>
+        <p>If you want to see the <a id="terms-link-inline" href="#terms">Terms of Service</a>, click the <strong>Terms of Service</strong> button above.</p>
+      </footer>
+    </main>
+
+    <article id="terms-view" class="card" style="display:none">
+      <header style="display:flex;justify-content:space-between;align-items:center">
+        <div>
+          <h1>Terms of Service</h1>
+          <p class="small">Last updated: September 17, 2025</p>
+        </div>
+        <div>
+          <button id="back-btn" class="btn-ghost">← Back</button>
+        </div>
+      </header>
+
+      <section>
+        <h2>1. Acceptance</h2>
+        <p>By using the app, you agree to these terms. If you do not agree, please do not use the app.</p>
+      </section>
+
+      <section>
+        <h2>2. Permitted Use</h2>
+        <p>You may use the app in accordance with the law and these terms. It is prohibited to use it for illegal activities, harass users, or modify the service without permission.</p>
+      </section>
+
+      <section>
+        <h2>3. Intellectual Property</h2>
+        <p>The app content and brand are the property of the developer or licensors. Do not copy or redistribute without permission.</p>
+      </section>
+
+      <section>
+        <h2>4. Limitation of Liability</h2>
+        <p>To the maximum extent permitted by law, we are not responsible for indirect damages, loss of profits, or data.</p>
+      </section>
+
+      <section>
+        <h2>5. Changes</h2>
+        <p>We reserve the right to modify these terms and the privacy policy. We will publish the date of the last update.</p>
+      </section>
+
+      <footer style="margin-top:18px">
+        <p class="small">Contact: <a href="mailto:callmesamuxd12@gmail.com">callmesamuxd12@gmail.com</a></p>
+      </footer>
+    </article>
+
+  </div>
+
+  <script>
+    const privacyView = document.getElementById('privacy-view');
+    const termsView = document.getElementById('terms-view');
+    const termsBtn = document.getElementById('terms-btn');
+    const backBtn = document.getElementById('back-btn');
+    const termsLinkInline = document.getElementById('terms-link-inline');
+
+    function showTerms(){
+      privacyView.style.display = 'none';
+      termsView.style.display = 'block';
+      history.pushState({page:'terms'}, '', '#terms');
+      document.getElementById('page-title').textContent = 'Terms of Service';
+    }
+    function showPrivacy(){
+      termsView.style.display = 'none';
+      privacyView.style.display = 'block';
+      history.pushState({page:'privacy'}, '', '#privacy');
+      document.getElementById('page-title').textContent = 'Privacy Policy';
+    }
+
+    termsBtn.addEventListener('click', function(e){
+      e.preventDefault(); showTerms();
+    });
+    termsLinkInline.addEventListener('click', function(e){e.preventDefault(); showTerms();});
+    backBtn.addEventListener('click', function(){ showPrivacy(); });
+
+    window.addEventListener('popstate', function(ev){
+      if(ev.state && ev.state.page === 'terms') showTerms();
+      else showPrivacy();
+    });
+
+    if(location.hash === '#terms') showTerms();
+  </script>
+</body>
+</html>
